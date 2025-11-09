@@ -1,0 +1,3 @@
+Webpack purpose :
+
+1. Webpack gathers all of your js files to create an unique js file.
